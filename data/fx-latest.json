@@ -1,14 +1,14 @@
 {
-  "date_utc": "2026-12-11",
+  "date_utc": "2026-12-12",
   "base": "AUD",
   "rates": {
-    "USD": 0.654006,
-    "CNY": 4.369174,
-    "GBP": 0.504588,
-    "NZD": 1.215007,
-    "EUR": 0.604779,
-    "JPY": 105.601039
+    "USD": 0.652337,
+    "CNY": 4.358263,
+    "GBP": 0.50471,
+    "NZD": 1.211858,
+    "EUR": 0.604373,
+    "JPY": 105.235368
   },
   "source": "open.er-api.com (ExchangeRate-API)",
-  "source_updated_utc": "Fri, 11 Dec 2026 00:02:31 +0000"
+  "source_updated_utc": "Sat, 12 Dec 2026 00:02:32 +0000"
 }
