@@ -1,14 +1,14 @@
 {
-  "date_utc": "2027-01-01",
+  "date_utc": "2027-01-02",
   "base": "AUD",
   "rates": {
-    "USD": 0.647947,
-    "CNY": 4.319501,
-    "GBP": 0.5103,
-    "NZD": 1.21578,
-    "EUR": 0.611852,
-    "JPY": 105.453897
+    "USD": 0.64793,
+    "CNY": 4.320773,
+    "GBP": 0.510223,
+    "NZD": 1.215978,
+    "EUR": 0.611828,
+    "JPY": 105.442571
   },
   "source": "open.er-api.com (ExchangeRate-API)",
-  "source_updated_utc": "Fri, 01 Jan 2027 00:02:31 +0000"
+  "source_updated_utc": "Sat, 02 Jan 2027 00:02:31 +0000"
 }
